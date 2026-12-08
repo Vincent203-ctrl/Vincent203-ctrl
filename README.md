@@ -59,6 +59,16 @@ I enjoy solving real-world problems, developing user-friendly applications, impl
 ### 🛡️ 1. SafeRoute SA
 **Community Safety & Incident Reporting Web Application**
 
+# 🛡️ SafeRoute SA
+
+## 🚀 Live Demo
+
+**Explore the live application:**
+
+[🌐 Launch SafeRoute SA](https://saferoutesa.somee.com/)
+
+SafeRoute SA is a full-stack community safety and incident reporting web application developed using C#, ASP.NET Core MVC, Entity Framework Core and SQL Server.
+
 **Role:** Full-Stack ASP.NET Core MVC Developer
 
 Developed a community safety platform that allows users to report incidents, track their reports, and receive notifications.
